@@ -1,0 +1,145 @@
+/* 页面背景 */
+/* .login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to right, #d0e7ff, #a3d0ff);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+} */
+
+.login-page {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  /* 背景图 + 半透明遮罩（若图片不存在会回退到下面的渐变） */
+  background-image:
+
+    url('../../../public/images/login-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  /* 可选：固定背景，视需要移除 */
+
+  /* 字体保留原设置 */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 登录卡片 */
+.login-card {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 500px;
+  box-sizing: border-box;
+}
+
+/* Logo */
+.logo-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.logo {
+  height: 56px;
+}
+
+/* 标题 */
+.title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 30px;
+}
+
+/* 表单 */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* 输入框组 */
+.input-group {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888888;
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px 12px 10px 36px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  border-bottom-left-radius: 6px !important;
+  border-top-left-radius: 6px !important;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: all 0.2s;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #0072c6;
+  box-shadow: 0 0 0 2px rgba(0, 114, 198, 0.2);
+}
+
+/* 选项区域 */
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #555555;
+  align-items: center;
+}
+
+.remember-me input {
+  margin-right: 6px;
+}
+
+/* 错误提示 */
+.error-msg {
+  color: #d93025;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* 登录按钮 */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #0072c6;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.login-btn:hover {
+  background-color: #005a9e;
+}
+
+/* 页脚 */
+.footer {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 13px;
+  color: #888888;
+}
